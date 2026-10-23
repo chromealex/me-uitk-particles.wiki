@@ -1,4 +1,4 @@
-[Home](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [English](https://github.com/chromealex/me-uitk-particles/wiki/UXML-and-USS) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/UXML-and-USS-ru)
+[Home and contents](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/UXML-and-USS-ru)
 
 # UXML and USS
 

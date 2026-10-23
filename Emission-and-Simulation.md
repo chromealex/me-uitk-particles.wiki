@@ -1,4 +1,4 @@
-[Home](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [English](https://github.com/chromealex/me-uitk-particles/wiki/Emission-and-Simulation) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/Emission-and-Simulation-ru)
+[Home and contents](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/Emission-and-Simulation-ru)
 
 # Emission and simulation
 

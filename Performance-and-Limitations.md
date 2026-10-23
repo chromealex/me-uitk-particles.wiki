@@ -1,4 +1,4 @@
-[Home](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [English](https://github.com/chromealex/me-uitk-particles/wiki/Performance-and-Limitations) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/Performance-and-Limitations-ru)
+[Home and contents](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/Performance-and-Limitations-ru)
 
 # Performance and limitations
 

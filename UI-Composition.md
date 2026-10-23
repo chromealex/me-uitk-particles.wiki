@@ -1,4 +1,4 @@
-[Home](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [English](https://github.com/chromealex/me-uitk-particles/wiki/UI-Composition) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/UI-Composition-ru)
+[Home and contents](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/UI-Composition-ru)
 
 # UI composition
 

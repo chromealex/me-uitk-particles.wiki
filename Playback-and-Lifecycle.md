@@ -1,4 +1,4 @@
-[Home](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [English](https://github.com/chromealex/me-uitk-particles/wiki/Playback-and-Lifecycle) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/Playback-and-Lifecycle-ru)
+[Home and contents](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/Playback-and-Lifecycle-ru)
 
 # Playback and lifecycle
 

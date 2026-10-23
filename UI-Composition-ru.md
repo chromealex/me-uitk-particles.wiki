@@ -1,4 +1,4 @@
-[Home](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [English](https://github.com/chromealex/me-uitk-particles/wiki/UI-Composition) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/UI-Composition-ru)
+[Главная и оглавление](https://github.com/chromealex/me-uitk-particles/wiki/Home-ru) | [English](https://github.com/chromealex/me-uitk-particles/wiki/UI-Composition)
 
 # Размещение в UI
 

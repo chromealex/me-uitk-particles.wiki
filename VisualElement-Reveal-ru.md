@@ -1,4 +1,4 @@
-[Home](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [English](https://github.com/chromealex/me-uitk-particles/wiki/VisualElement-Reveal) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/VisualElement-Reveal-ru)
+[Главная и оглавление](https://github.com/chromealex/me-uitk-particles/wiki/Home-ru) | [English](https://github.com/chromealex/me-uitk-particles/wiki/VisualElement-Reveal)
 
 # Появление и скрытие UI
 

@@ -1,4 +1,4 @@
-[Home](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [English](https://github.com/chromealex/me-uitk-particles/wiki/VFX-Graph) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/VFX-Graph-ru)
+[Главная и оглавление](https://github.com/chromealex/me-uitk-particles/wiki/Home-ru) | [English](https://github.com/chromealex/me-uitk-particles/wiki/VFX-Graph)
 
 # VFX Graph
 

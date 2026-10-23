@@ -1,4 +1,4 @@
-[Home](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [English](https://github.com/chromealex/me-uitk-particles/wiki/VisualElement-Reveal) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/VisualElement-Reveal-ru)
+[Home and contents](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/VisualElement-Reveal-ru)
 
 # VisualElement reveal
 

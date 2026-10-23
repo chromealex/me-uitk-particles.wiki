@@ -1,4 +1,4 @@
-[Home](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [English](https://github.com/chromealex/me-uitk-particles/wiki/Transfers-and-State) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/Transfers-and-State-ru)
+[Home and contents](https://github.com/chromealex/me-uitk-particles/wiki/Home) | [Русский](https://github.com/chromealex/me-uitk-particles/wiki/Transfers-and-State-ru)
 
 # Transfers and state
 
